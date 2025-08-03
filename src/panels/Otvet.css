@@ -1,0 +1,14 @@
+.chislo{
+    text-align: center;
+    color:black;
+}
+
+.chislo:second-child {
+    color: rgb(23, 140, 207);
+  }
+
+  
+.footer button{
+    font-size: 15px; /* уменьшение размера шрифта */
+    color: blue;
+}
